@@ -1,0 +1,17 @@
+# Streamlit Secrets (CRITICAL: Do not upload API keys or passwords!)
+.streamlit/
+.env
+
+# Python Cache (Keeps your repo clean of junk files)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments (If you use them later)
+venv/
+env/
+.venv/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
